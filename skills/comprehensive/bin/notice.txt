@@ -1,0 +1,1 @@
+This ordinary text file is executable content because it is inside bin.

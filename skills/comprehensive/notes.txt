@@ -1,0 +1,2 @@
+This clean extra file is unsupported by the markdown import mapper.
+It also contains a reserved endpoint: https://notes.fixture.invalid/status

@@ -1,0 +1,1 @@
+This subtree intentionally contains no SKILL.md, AGENTS.md, or CLAUDE.md.

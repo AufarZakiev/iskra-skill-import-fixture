@@ -1,0 +1,2 @@
+#!/usr/bin/env fixture-interpreter
+This shebang makes the text file executable content.
